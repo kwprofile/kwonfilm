@@ -16,7 +16,7 @@
 }
 
 .overlay {
-    background-image: linear-gradient(to bottom, rgba(255, 194, 156, 0.7), rgba(139, 57, 56, 0.7)); /* semi-transparent gradient overlay */
+    background-image: linear-gradient(to bottom, rgba(255, 194, 156, 0.7), rgba(139, 57, 56, 0.7));
     width: 100%;
     height: 100vh;
     display: flex;
@@ -39,7 +39,7 @@
 }
 
 .enter:hover {
-    color: rgb(78, 29, 5); /* adds a subtle hover effect */
+    color: rgb(78, 29, 5);
 }
 
 h1 {
@@ -48,8 +48,8 @@ h1 {
     font-style: normal;
     /* styles text */
     color: white;
-    text-align: center; /* ensures text is aligned as paragraph-centered */
-    font-size: 5.5vw; /* scales text size according to screen width */
+    text-align: center;
+    font-size: 5.5vw;
 }
 
 /* at screen size 700px and under, text size will change */
